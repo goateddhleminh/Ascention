@@ -356,7 +356,7 @@ export const QUESTS: QuestDefinition[] = [
   },
   {
     id: 'quest_summit_5',
-    title: 'Cloudspire Conqueror',
+    title: 'Ascention Conqueror',
     description: 'Reach Floor 5 (Solar Summit) or higher.',
     statKey: 'highestFloor',
     target: 5,

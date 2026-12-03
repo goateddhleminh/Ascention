@@ -3,8 +3,8 @@ import { SKILLS } from '../config/skills';
 import { SKINS, UPGRADES } from '../config/items';
 
 export const CURRENT_SAVE_VERSION = 2;
-export const SAVE_STORAGE_KEY = 'cloudspire_ascent_save_v2';
-export const LEGACY_SAVE_STORAGE_KEYS = ['cloudspire_ascent_save_v1', 'cloudspire_save'];
+export const SAVE_STORAGE_KEY = 'ascention_save_v2';
+export const LEGACY_SAVE_STORAGE_KEYS = ['cloudspire_ascent_save_v2', 'cloudspire_ascent_save_v1', 'cloudspire_save'];
 
 export type GraphicsQuality = 'low' | 'medium' | 'high';
 

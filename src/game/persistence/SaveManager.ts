@@ -38,7 +38,7 @@ export class SaveManager {
         this.storageAvailable = false;
         return null;
       }
-      const probeKey = '__cloudspire_storage_probe__';
+      const probeKey = '__ascention_storage_probe__';
       window.localStorage.setItem(probeKey, '1');
       window.localStorage.removeItem(probeKey);
       this.storageAvailable = true;

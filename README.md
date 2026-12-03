@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cloudspire Ascent
+# Ascention
 
 **A locally playable 3D sky-tower action-platformer with 31 Blender-sculpted `.glb` assets, real-time sword ribbon VFX, 5-bus `.wav` audio, Roblox-style Left Alt Shift Lock, and optional Supabase cloud saves & global leaderboards.**
 
@@ -13,7 +13,7 @@
 
 <br />
 
-<img src="./docs/preview.png" alt="Cloudspire Ascent 3D Sky Sanctuary Hub Preview" width="85%" />
+<img src="./docs/preview.png" alt="Ascention 3D Sky Sanctuary Hub Preview" width="85%" />
 
 <br />
 
@@ -29,7 +29,7 @@
 - **✨ Combat VFX & 5-Bus `.wav` Audio**: Real-time 3D weapon ribbon trails (`BladeBase` -> `BladeTip`), directional star-sparks, crescent slashes, floating damage numbers, and 41 synthesized 44.1kHz `.wav` cues routed across Master, Music (with combat ducking), Combat SFX, Sky Wind Ambience, and UI buses.
 - **🎮 Responsive Controls & Left Alt Shift Lock**: PC-first third-person movement with coyote/double jump, 3-hit melee combo, active skills, Gamepad support, and **`Left Alt`** Free Mouse toggle to unlock your cursor on the fly without pausing.
 - **🖥️ Live 3D WebGL Turntable & Screen-Stack UI**: Offscreen-rendered 3D weapon, skin, and NPC bust portraits, interactive drag-to-rotate 3D loadout showcase, Combo Hit-Streak HUD, and keyboard/gamepad focus-trapped modals.
-- **☁️ Local-First + Supabase Cloud Sync**: Instant browser `localStorage` persistence (`cloudspire_ascent_save_v2`) paired with optional **Supabase** Auth, RLS-protected cloud saves (`player_saves`), `run_history`, and a live **Global Cloud Leaderboard**.
+- **☁️ Local-First + Supabase Cloud Sync**: Instant browser `localStorage` persistence (`ascention_save_v2`) paired with optional **Supabase** Auth, RLS-protected cloud saves (`player_saves`), `run_history`, and a live **Global Cloud Leaderboard**.
 
 ---
 
@@ -81,8 +81,8 @@ flowchart LR
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/goateddhleminh/cloudspire-ascent.git
-cd cloudspire-ascent
+git clone https://github.com/goateddhleminh/Ascention.git
+cd Ascention
 
 # 2. Install dependencies
 npm install
@@ -128,7 +128,7 @@ npm run build
 ## Project Directory Tree
 
 ```text
-3D Tower - Cloudspire Ascent/
+Ascention/
 ├── blender/                     # Headless Blender 5.3 Python generators & contact-sheet renderer
 ├── docs/
 │   ├── art-direction-brief.md   # Visual palette, proportions & lighting guide

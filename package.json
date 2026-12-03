@@ -1,8 +1,8 @@
 {
-  "name": "cloudspire-ascent",
+  "name": "ascention",
   "private": true,
   "version": "1.0.0",
-  "description": "Cloudspire Ascent — A locally playable 3D procedural sky-tower action game built with TypeScript, Vite, and Three.js",
+  "description": "Ascention — A locally playable 3D procedural sky-tower action game built with TypeScript, Vite, and Three.js",
   "type": "module",
   "scripts": {
     "dev": "vite",

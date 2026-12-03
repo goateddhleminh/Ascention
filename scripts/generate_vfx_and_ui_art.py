@@ -1,5 +1,5 @@
 """
-Deterministic RGBA Particle & UI Emblem Generator for Cloudspire Ascent.
+Deterministic RGBA Particle & UI Emblem Generator for Ascention.
 Ensures true alpha channels and bleeds RGB color into alpha=0 pixels to prevent dark fringes.
 """
 import math
@@ -165,7 +165,7 @@ def make_crit_flare(path: str, size: int = 256):
 
 
 def make_ui_emblems():
-    # 1. Cloudspire Crest Emblem (128x128 RGBA)
+    # 1. Ascention Crest Emblem (128x128 RGBA)
     size = 128
     img = Image.new("RGBA", (size, size), (56, 189, 248, 0))
     draw = ImageDraw.Draw(img)

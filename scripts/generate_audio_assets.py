@@ -1,5 +1,5 @@
 """
-Procedural Studio .WAV Sound Effect & Adaptive Music Stem Generator for Cloudspire Ascent.
+Procedural Studio .WAV Sound Effect & Adaptive Music Stem Generator for Ascention.
 Outputs 44.1 kHz, 16-bit PCM mono/stereo WAV files normalized safely below -1.5 dBTP (0.84 peak).
 """
 import math

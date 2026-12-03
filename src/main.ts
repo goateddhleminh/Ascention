@@ -12,4 +12,4 @@ const app = new GameApp(canvas, uiLayer);
 app.start();
 
 // Expose non-intrusive debug handle on window for local inspection if desired
-(window as unknown as { __CLOUDSPIRE__?: GameApp }).__CLOUDSPIRE__ = app;
+(window as unknown as { __ASCENTION__?: GameApp }).__ASCENTION__ = app;

@@ -48,7 +48,7 @@ for dirpath, _, filenames in os.walk(ASSETS_DIR):
         )
 
 manifest = {
-    "project": "Cloudspire Ascent",
+    "project": "Ascention",
     "version": "2.0.0",
     "visual_system": "Celestial Toybox Bastion",
     "total_assets": len(entries),

@@ -1,4 +1,4 @@
-# Cloudspire Ascent — Art Direction & Technical Asset Brief
+# Ascention — Art Direction & Technical Asset Brief
 
 ## 1. Technical Frame
 

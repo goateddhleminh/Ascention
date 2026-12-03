@@ -308,7 +308,7 @@ export class UIController {
           <div class="hud-surface floor-plaque">
             <div class="floor-plaque-icon">${ICONS.upArrow}</div>
             <div class="floor-plaque-copy" style="min-width:162px;">
-              <div class="floor-plaque-heading" id="hud-floor-heading">CLOUDSPIRE</div>
+              <div class="floor-plaque-heading" id="hud-floor-heading">ASCENTION</div>
               <div class="floor-plaque-sub" id="hud-floor-sub">Sky Sanctuary</div>
               <div class="floor-progress-track" id="hud-floor-prog-wrap" style="display:none;">
                 <div class="floor-progress-fill" id="hud-floor-prog-fill" style="width:0%;"></div>
@@ -547,7 +547,7 @@ export class UIController {
         this.elBoonsStrip.innerHTML = pills.join('');
       }
     } else {
-      this.elFloorHeading.textContent = 'CLOUDSPIRE';
+      this.elFloorHeading.textContent = 'ASCENTION';
       this.elFloorSub.textContent =
         save.stats.highestFloor > 0
           ? `Sky Sanctuary · Best Floor ${save.stats.highestFloor}`
@@ -852,7 +852,7 @@ export class UIController {
         : dlg.action === 'inventory'
           ? 'Open Armory Loadout'
           : dlg.action === 'start_run'
-            ? 'Enter Cloudspire Run'
+            ? 'Enter Ascention Run'
             : null;
 
     this.modalRoot.innerHTML = `

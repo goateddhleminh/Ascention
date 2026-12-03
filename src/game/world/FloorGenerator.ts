@@ -84,7 +84,7 @@ export function createHubLayout(): FloorLayout {
         y: 0.6,
         z: -24.2,
         radius: 2.9,
-        label: 'Enter Cloudspire Run',
+        label: 'Enter Ascention Run',
       },
       {
         id: 'hub_shop',

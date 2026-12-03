@@ -336,7 +336,7 @@ export class GameApp {
     this.input.setSuspended(false);
 
     this.events.emit('toast', {
-      text: `Entered Floor ${run.floor} · ${this.world.currentLayout?.theme.name ?? 'Cloudspire'}`,
+      text: `Entered Floor ${run.floor} · ${this.world.currentLayout?.theme.name ?? 'Ascention'}`,
       tone: 'info',
     });
   }
@@ -634,8 +634,8 @@ export class GameApp {
       this.activeDialogue = {
         npcId: inter.spec.npcId,
         npcName: inter.spec.npcName ?? 'Sanctuary Keeper',
-        npcRole: inter.spec.npcRole ?? 'Cloudspire Sanctuary',
-        lines: inter.spec.npcLines ?? ['Welcome to Cloudspire Sanctuary, Vanguard!'],
+        npcRole: inter.spec.npcRole ?? 'Ascention Sanctuary',
+        lines: inter.spec.npcLines ?? ['Welcome to Ascention Sanctuary, Vanguard!'],
         action: inter.spec.npcAction,
       };
       this.pushModal('dialogue');
@@ -976,7 +976,7 @@ export class GameApp {
       pointerLocked: this.input.pointerLocked,
       gamepadConnected: this.input.gamepadConnected,
       floor: 0,
-      floorTitle: 'CLOUDSPIRE',
+      floorTitle: 'ASCENTION',
       floorSubtitle: 'Sky Sanctuary',
       objectiveText: 'Enter North Portal',
       objectiveProgress: `Best Floor ${save.stats.highestFloor}`,
